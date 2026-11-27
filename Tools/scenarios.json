@@ -1,0 +1,50 @@
+{
+  "defaults": {
+    "seed": 1,
+    "fps": 60,
+    "quality": "medium",
+    "width": 1920,
+    "height": 1080,
+    "fullscreen": false,
+    "thresholds": {
+      "dropped_per_min": 0.5,
+      "repeated_per_min": 0.5,
+      "audio_early_ms": 45,
+      "audio_late_ms": 125,
+      "sync_spread_ms": 20,
+      "sync_drift_ms_per_min": 5
+    }
+  },
+  "scenarios": {
+    "sync": {
+      "about": "Only a test pattern: the capture pipeline alone (drops, repeats, audio/video sync, delay). Start here, and use it to calibrate.",
+      "args": ["--scene", "sync"],
+      "duration": 120
+    },
+    "calm": {
+      "about": "A black hole: dark space, slow movement, smooth gradients in the disk and the sky. Shows banding and how well low bitrates hold up.",
+      "args": ["--leg", "hole"],
+      "duration": 30
+    },
+    "storm": {
+      "about": "An asteroid belt with fights: dense detail, fast motion, particles, explosions, flashes. The hardest content for bitrate.",
+      "args": ["--leg", "belt"],
+      "duration": 40
+    },
+    "planet": {
+      "about": "A planet: re-entry, detailed terrain, water with reflections, clouds, a low flight. Fine texture in motion.",
+      "args": ["--leg", "planet"],
+      "duration": 50
+    },
+    "cuts": {
+      "about": "The journey from the start: hard camera cuts, the light-speed jump's flashes and tunnel, a change of place. Keyframes and scene changes.",
+      "args": [],
+      "duration": 120
+    },
+    "soak": {
+      "about": "An hour of the endless journey: stability, memory, drift over time.",
+      "args": [],
+      "duration": 3600
+    }
+  }
+}
